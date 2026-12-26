@@ -1,0 +1,7 @@
+id=quiet_fcm
+name=QuietFCM · 轻量推送守护
+version=v1.0.1 (102)
+versionCode=102
+author=Codex
+description=小米 14 | HyperOS 4 | 均衡省电。只维护 GMS 小米后台白名单，确认断线后请求重连。无定时心跳，不唤醒深睡。点「操作」查看状态。
+updateJson=https://github.com/qzxyyhyyzhcy/QuietFCM/releases/latest/download/update.json
